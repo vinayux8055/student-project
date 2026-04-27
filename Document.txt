@@ -1,0 +1,113 @@
+http://localhost/projetcolelction/
+ 
+ Home: http://localhost/projetcolelction/
+Login: http://localhost/projetcolelction/pages/login.php
+Register: http://localhost/projetcolelction/pages/register.php
+Dashboard: http://localhost/projetcolelction/pages/dashboard.php
+Code Lab: http://localhost/projetcolelction/pages/code_labs.php
+Admin Data: http://localhost/projetcolelction/pages/admin_data.php
+command prompt :  start http://localhost/projetcolelction/
+ http://localhost/phpmyadmin/index.php?route=/database/structure&db=collabconnect
+
+C:\xampp\mysql\bin\mysql.exe -u root -D collabconnect -e "SELECT 'USERS' AS section; SELECT id,name,email,skills,is_admin,created_at FROM users; SELECT 'PROJECTS' AS section; SELECT id,project_name,category,members_needed,contact_email,owner_id,created_at FROM projects; SELECT 'JOIN_REQUESTS' AS section; SELECT id,project_id,user_id,status,created_at FROM join_requests; SELECT 'CODE_LABS' AS section; SELECT id,project_id,language,last_status,last_runtime_ms,last_run_by,last_run_at,updated_at FROM project_workspaces;"
+ C:\xampp\mysql\bin\mysql.exe -u root -t -D collabconnect -e "SELECT 'USERS' AS section; SELECT id,name,email,skills,is_admin,created_at FROM users; SELECT 'PROJECTS' AS section; SELECT id,project_name,category,members_needed,contact_email,owner_id,created_at FROM projects; SELECT 'JOIN_REQUESTS' AS section; SELECT id,project_id,user_id,status,created_at FROM join_requests; SELECT 'CODE_LABS' AS section; SELECT id,project_id,language,last_status,last_runtime_ms,last_run_by,last_run_at,updated_at FROM project_workspaces;"
+==========================================================================
+From Scratch To End
+
+Install and open XAMPP.
+Start Apache and MySQL.
+Keep the project in:
+C:\xampp\htdocs\projetcolelction
+Import the database:
+http://localhost/phpmyadmin/
+Create or select database collabconnect.
+Import database.sql.
+Open the app:
+http://localhost/projetcolelction/
+Main URLs
+
+Home:
+http://localhost/projetcolelction/
+Register:
+http://localhost/projetcolelction/pages/register.php
+Login:
+http://localhost/projetcolelction/pages/login.php
+Projects:
+http://localhost/projetcolelction/projects.php
+Create Project:
+http://localhost/projetcolelction/create_project.php
+Dashboard:
+http://localhost/projetcolelction/pages/dashboard.php
+Profile:
+http://localhost/projetcolelction/pages/profile.php
+Code Labs:
+http://localhost/projetcolelction/pages/code_labs.php
+Admin Data:
+http://localhost/projetcolelction/pages/admin_data.php
+Full User Flow
+
+Open Register.
+Create account with name, email, password.
+Login using that email and password.
+Open Profile if you want to update skills or profile photo.
+Open Create Project.
+Enter project name, description, skills, members needed, category, contact email.
+Submit the form.
+Open Dashboard.
+Your created project will appear there.
+Open Projects to see all projects.
+Join Request Flow
+
+Logout.
+Register a second account.
+Login with second account.
+Open Projects.
+Click Join Project on a project.
+Logout.
+Login again with the project owner account.
+Open Dashboard.
+In Requests and members, click Accept or Reject.
+Email Flow
+
+If SMTP is configured, email sends automatically when:
+someone sends a join request
+owner accepts or rejects
+If email is not working, check:
+C:\xampp\htdocs\projetcolelction\logs\email.log
+Code Lab Flow
+
+Login as owner or accepted member.
+Open Code Labs.
+Open a project lab.
+Choose language:
+Java
+JavaScript
+HTML Preview
+Write code.
+Click Save.
+Click Run Code or Refresh Preview.
+Admin Flow
+
+Login with admin account.
+Open:
+http://localhost/projetcolelction/pages/admin_data.php
+You can see users, projects, join requests, and code lab data.
+Simple End-To-End Test
+
+User 1 registers.
+User 1 logs in.
+User 1 creates a project.
+User 1 logs out.
+User 2 registers.
+User 2 logs in.
+User 2 joins the project.
+User 2 logs out.
+User 1 logs in.
+User 1 accepts the join request in Dashboard.
+User 2 logs in again.
+User 2 opens Code Lab.
+If you want, I can also give you:
+
+a very short version
+a PDF/project report style version
+a presentation steps version

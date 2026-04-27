@@ -1,0 +1,17 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local runtime data
+logs/*
+!logs/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# Local mail credentials
+includes/smtp.php
+
+# Optional local environment files
+.env
+.env.*
